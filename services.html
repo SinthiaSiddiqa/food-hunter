@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+       
+        .navbar {
+            background-color: #3aaa65; /* Custom color */
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: white;
+        }
+        .navbar-brand:hover {
+            color: #f8f9fa;
+        }
+        .nav-link {
+            color: white;
+            font-size: 1.1rem;
+        }
+        .nav-link:hover {
+            color: #c4e9d7;
+        }
+        .navbar-nav {
+            margin: 0 auto;
+        }
+        .search-input {
+            max-width: 200px;
+        }
+        .search-button {
+            background-color: white;
+            color: #3aaa65;
+        }
+        .search-button:hover {
+            background-color: #c4e9d4;
+            color: white;
+        }
+
+        .services-header {
+            background-color: #3aaa65;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .service-card {
+            border: none;
+            border-radius: 10px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .service-icon {
+            font-size: 50px;
+            color: #3aaa65;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .footer .social-icons {
+            margin: 20px 0;
+        }
+        .footer .social-icons a {
+            color: white;
+            margin: 0 10px;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+        .footer .social-icons a:hover {
+            color: #3aaa65;
+        }
+        .footer-links {
+            margin: 20px 0;
+        }
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+        .footer-links a:hover {
+            color: #3aaa65;
+        }
+        .footer p {
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <!-- Logo and Header -->
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="Food.png"  style="border-radius: 50px;" alt="Logo" width="40" height="40" class="me-2">
+                <span style="font-family: Dancing Script;">Food Hunter</span>
+            </a>
+
+            <!-- Toggle button for mobile view -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Centered Nav Items with Icons -->
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active d-flex align-items-center" href="index.html">
+                            <i class="fas fa-home me-2"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="about.html">
+                            <i class="fas fa-info-circle me-2" ></i> About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="services.html">
+                            <i class="fas fa-cogs me-2"></i> Services
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="contact.html">
+                            <i class="fas fa-envelope me-2"></i> Contact
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Search Option -->
+                <form class="d-flex ms-auto">
+                    <input class="form-control me-2 search-input" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn search-button" type="submit">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="services-header">
+            <h1><i class="fas fa-concierge-bell"></i> Our Services</h1>
+            <p>Explore the exceptional services we provide for our valued customers.</p>
+        </div>
+
+        <div class="row mt-5">
+            <!-- Service 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card service-card text-center p-4">
+                    <i class="fas fa-truck service-icon"></i>
+                    <h5 class="mt-3">Home Delivery</h5>
+                    <p>Fast and reliable home delivery for all your spice needs, straight to your doorstep.</p>
+                </div>
+            </div>
+            <!-- Service 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card service-card text-center p-4">
+                    <i class="fas fa-seedling service-icon"></i>
+                    <h5 class="mt-3">Organic Products</h5>
+                    <p>High-quality organic spices sourced from trusted farms to ensure freshness and health.</p>
+                </div>
+            </div>
+            <!-- Service 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card service-card text-center p-4">
+                    <i class="fas fa-headset service-icon"></i>
+                    <h5 class="mt-3">Customer Support</h5>
+                    <p>24/7 dedicated customer support to assist you with your inquiries and orders.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Service 4 -->
+            <div class="col-md-4 mb-4">
+                <div class="card service-card text-center p-4">
+                    <i class="fas fa-shopping-basket service-icon"></i>
+                    <h5 class="mt-3">In-Store Shopping</h5>
+                    <p>Visit our store to explore and handpick your favorite spices with expert guidance.</p>
+                </div>
+            </div>
+            <!-- Service 5 -->
+            <div class="col-md-4 mb-4">
+                <div class="card service-card text-center p-4">
+                    <i class="fas fa-gift service-icon"></i>
+                    <h5 class="mt-3">Gift Packaging</h5>
+                    <p>Beautifully crafted spice gift sets for every occasion, tailored to your preferences.</p>
+                </div>
+            </div>
+            <!-- Service 6 -->
+            <div class="col-md-4 mb-4">
+                <div class="card service-card text-center p-4">
+                    <i class="fas fa-tags service-icon"></i>
+                    <h5 class="mt-3">Seasonal Discounts</h5>
+                    <p>Exciting seasonal discounts and offers on a wide range of spices and masala blends.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="footer-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <p>&copy; 2024 Food Hunter. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
